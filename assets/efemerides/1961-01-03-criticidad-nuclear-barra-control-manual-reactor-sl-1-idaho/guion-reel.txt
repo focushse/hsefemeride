@@ -1,0 +1,9 @@
+El 3 de enero de 1961, en Estados Unidos, tres operarios murieron en cuatro milésimas de segundo por levantar de más una barra metálica.
+
+En el reactor nuclear experimental SL-1 en Idaho, hacían mantenimiento manual nocturno para conectar los mandos.
+
+Para enganchar la barra central debían subirla diez centímetros. Pero subió cincuenta y el reactor entró en fisión descontrolada en milisegundos.
+
+El agua se volvió vapor de golpe, una explosión colosal eyectó la vasija de doce toneladas y atravesó el techo.
+
+¿La lección de Focus HSE? Seguridad inherente: ningún proceso de alto riesgo puede depender de la precisión milimétrica de un solo brazo humano. Topes físicos obligatorios. La seguridad está en los detalles.

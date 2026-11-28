@@ -1,0 +1,9 @@
+El 6 de enero de 2005, en Estados Unidos, un tren chocó a toda velocidad y liberó 90 toneladas de cloro gas en el pueblo de Graniteville.
+
+Un operario de la cuadrilla anterior se olvidó de volver a poner un cambio de vía manual a la posición recta.
+
+En plena noche cerrada y sin semáforos, el tren de carga entró a 75 km por hora a un desvío y se estrelló contra vagones parados.
+
+Un tanque de cloro se rajó. La nube química cubrió una fábrica textil y el pueblo entero: murieron nueve personas y más de quinientas terminaron en el hospital.
+
+¿La lección de Focus HSE? Nunca dejes un desvío o válvula crítica librada a la memoria humana: verificación cruzada y sistemas automáticos de frenado PTC. La seguridad está en los detalles.
