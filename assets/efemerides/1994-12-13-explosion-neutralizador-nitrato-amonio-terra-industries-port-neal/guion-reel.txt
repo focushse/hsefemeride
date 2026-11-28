@@ -1,0 +1,9 @@
+El 13 de diciembre de 1994, en Iowa, una fábrica de fertilizantes de Terra Industries voló por el aire por dejar un reactor desatendido.
+
+En el neutralizador mezclaban amoníaco con ácido nítrico para hacer nitrato de amonio. Hubo una falla y pararon la máquina pero dejaron el químico adentro.
+
+Para que no se enfriara, le metieron vapor directo durante 8 horas. Nadie midió el pH que se volvió ácido como una batería.
+
+El nitrato de amonio ácido y recalentado entró en reacción en cadena y estalló con la fuerza de 20 toneladas de dinamita, matando a 4 operarios.
+
+¿La lección de Focus HSE? Jamás calientes un químico estancado sin agitación ni control automático de pH. La seguridad está en los detalles.
