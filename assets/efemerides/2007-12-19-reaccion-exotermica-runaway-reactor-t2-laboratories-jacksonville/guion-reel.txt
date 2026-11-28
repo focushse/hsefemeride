@@ -1,0 +1,9 @@
+El 19 de diciembre de 2007, en Florida, la química T2 Laboratories voló en pedazos con la fuerza de 600 kilos de TNT: 4 trabajadores murieron.
+
+Fabricaban un aditivo para nafta en un reactor gigante de acero de 7 centímetros de espesor. El proceso generaba mucho calor y necesitaba agua fría continua.
+
+La bomba de agua falló y no tenían ningún sistema de enfriamiento de respaldo.
+
+La temperatura subió sin control hasta que los químicos entraron en una reacción en cadena. La válvula de alivio era muy chica para tanto vapor y el reactor estalló como una bomba.
+
+¿La lección de Focus HSE? Siempre ten refrigeración de respaldo y calcula el alivio de presión para el peor escenario. La seguridad está en los detalles.

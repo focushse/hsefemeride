@@ -1,0 +1,9 @@
+El 18 de diciembre de 2018, en Texas, 21 trabajadores terminaron quemados en la planta química de Kuraray por un error de cañerías insólito.
+
+Arrancaban un reactor después de un mantenimiento mayor. Había decenas de contratistas en las pasarelas terminando tareas menores.
+
+El reactor levantó demasiada presión y una válvula de seguridad se abrió para aliviarlo. Pero la tubería de escape apuntaba directo al piso, en plena pasarela.
+
+Una tonelada de gas etileno hirviendo bañó a los operarios y se prendió fuego al tocar un motor.
+
+¿La lección de Focus HSE? Las válvulas de alivio deben descargar a la antorcha, nunca al piso, y en los arranques nadie ajeno debe estar en la planta. La seguridad está en los detalles.
