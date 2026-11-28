@@ -1,4 +1,4 @@
-# Dossier Técnico: Expediente #165 (2026-12-06)
+# Dossier Técnico: Expediente #164 (2026-12-06)
 
 # EL COLOSO EN LLAMAS: LA DEVASTADORA EXPLOSIÓN NAVAL DE HALIFAX
 

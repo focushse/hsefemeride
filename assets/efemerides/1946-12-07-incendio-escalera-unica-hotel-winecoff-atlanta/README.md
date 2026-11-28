@@ -1,4 +1,4 @@
-# Expediente #166 (07 DICIEMBRE) — LA TRAMPA VERTICAL: EL MORTAL INCENDIO DEL HOTEL WINECOFF EN ATLANTA
+# Expediente #165 (07 DICIEMBRE) — LA TRAMPA VERTICAL: EL MORTAL INCENDIO DEL HOTEL WINECOFF EN ATLANTA
 
 **Tipo de Riesgo:** Protección Contra Incendios (NFPA) / Evacuación y Vías de Escape / Compartimentación
 

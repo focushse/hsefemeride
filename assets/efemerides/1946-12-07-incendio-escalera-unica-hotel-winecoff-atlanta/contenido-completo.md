@@ -1,4 +1,4 @@
-# Dossier Técnico: Expediente #166 (2026-12-07)
+# Dossier Técnico: Expediente #165 (2026-12-07)
 
 # LA TRAMPA VERTICAL: EL MORTAL INCENDIO DEL HOTEL WINECOFF EN ATLANTA
 
