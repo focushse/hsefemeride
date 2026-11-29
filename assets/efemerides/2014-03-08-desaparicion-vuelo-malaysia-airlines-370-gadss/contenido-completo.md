@@ -1,0 +1,26 @@
+# EL RASTRO BORRADO: EL MISTERIO DEL VUELO MH370
+
+**Fecha:** 08 MARZO
+**Expediente:** #067 (2027)
+**Tipo de Riesgo:** Sistemas de Localización y Vigilancia en Espacio Aéreo Remoto
+
+## Subtítulo
+Apagado de transpondedores en punto ciego radar, desvío hacia el Índico y la revolución del sistema GADSS.
+
+## Descripción de los Hechos
+El 8 de marzo de 2014, el vuelo MH370 de Malaysia Airlines, un Boeing 777-200ER con 239 personas rumbo a Beijing, desapareció de los radares secundarios sobre el golfo de Tailandia. El transpondedor y el sistema ACARS fueron apagados deliberadamente en el límite de control entre Malasia y Vietnam.
+
+El avión realizó un giro brusco hacia el oeste, atravesó la península malaya y voló durante más de seis horas rumbo al sur del océano Índico guiado por señales electrónicas periódicas a los satélites Inmarsat ('handshakes') hasta agotar su combustible en aguas profundas sin que hasta hoy se hayan hallado sus restos principales.
+
+La inexplicable desaparición transformó la aviación comercial: la OACI aprobó el Sistema Mundial de Socorro y Seguridad Aeronáutica (GADSS), que exige a los aviones de pasajeros transmitir su posición satelital cada 15 minutos en vuelo normal y cada minuto ante anomalías, además de balizas submarinas con 90 días de autonomía.
+
+## Lecciones Aprendidas Clave
+- Vulnerabilidad de los sistemas de seguimiento tradicionales dependientes de transpondedores desconectables desde cabina.
+- Falta de cobertura radar primaria en trayectos transoceánicos y puntos de transferencia entre países.
+- Adopción obligatoria de tecnología satelital ADS-B espacial y sistemas GADSS para rastreo ininterrumpido.
+- Mejora en las baterías de transmisores de localización de emergencia submarinos (ULB) de 30 a 90 días.
+
+## Pregunta para el Equipo
+> ¿Dispone su flota o maquinaria pesada en áreas remotas de telemetría satelital redundante e inmune a la desconexión manual del operador?
+
+**Fuente Técnica:** The Malaysian ICAO Annex 13 Safety Investigation Team for MH370 & OACI GADSS Guidelines
