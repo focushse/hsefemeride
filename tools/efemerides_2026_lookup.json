@@ -1,0 +1,1325 @@
+{
+  "26 JUNIO": {
+    "id": "001",
+    "fecha": "26 JUNIO",
+    "titular": "CAMIÓN CON EXPLOSIVOS SIN SEÑALIZACIÓN: TRAGEDIA EN MARSHALLS CREEK",
+    "carpeta": "assets/efemerides/1964-06-26-marshalls-creek/",
+    "subtitulo": "Tragedia por falta de identificación y advertencia en transporte de materiales peligrosos."
+  },
+  "27 JUNIO": {
+    "id": "002",
+    "fecha": "27 JUNIO",
+    "titular": "UN TREN ENTRÓ A LA ESTACIÓN... SIN FRENOS",
+    "carpeta": "assets/efemerides/1988-06-27-gare-de-lyon/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "28 JUNIO": {
+    "id": "003",
+    "fecha": "28 JUNIO",
+    "titular": "ENTRÓ A SALVAR A SU COMPAÑERO... Y NUNCA VOLVIÓ A SALIR",
+    "carpeta": "assets/efemerides/1988-06-28-bastian-plating/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "29 JUNIO": {
+    "id": "004",
+    "fecha": "29 JUNIO",
+    "titular": "EL FUEGO NO LOS MATÓ... EL HUMO SÍ",
+    "carpeta": "assets/efemerides/1972-06-29-sunshine-mine/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "30 JUNIO": {
+    "id": "005",
+    "fecha": "30 JUNIO",
+    "titular": "NO VEÍAN EL PELIGRO... PERO 80 000 PERSONAS TUVIERON QUE ABANDONAR SUS CASAS",
+    "carpeta": "assets/efemerides/1992-06-30-superior-nemadji-derailment/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "1 JULIO": {
+    "id": "006",
+    "fecha": "1 JULIO",
+    "titular": "LA FÁBRICA DESAPARECIÓ EN MENOS DE CINCO SEGUNDOS",
+    "carpeta": "assets/efemerides/1918-07-01-chilwell-shell-factory/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "2 JULIO": {
+    "id": "007",
+    "fecha": "2 JULIO",
+    "titular": "EL FUEGO PODÍA ESPERAR... LAS PERSONAS NO",
+    "carpeta": "assets/efemerides/1937-07-02-holditch-mine/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "3 JULIO": {
+    "id": "008",
+    "fecha": "3 JULIO",
+    "titular": "290 PERSONAS MURIERON POR UNA IDENTIFICACIÓN EQUIVOCADA",
+    "carpeta": "assets/efemerides/1988-07-03-iran-air-655/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "4 JULIO": {
+    "id": "009",
+    "fecha": "4 JULIO",
+    "titular": "EL PELIGRO YA HABÍA SIDO ADVERTIDO... NADIE ACTUÓ",
+    "carpeta": "assets/efemerides/1944-07-04-aarhus-port/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "5 JULIO": {
+    "id": "010",
+    "fecha": "5 JULIO",
+    "titular": "EL INSTRUMENTO QUE DEBÍA PROTEGER LA PLANTA... HABÍA DEJADO DE FUNCIONAR",
+    "carpeta": "assets/efemerides/1990-07-05-arco-channelview/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "6 JULIO": {
+    "id": "011",
+    "fecha": "6 JULIO",
+    "titular": "UNA SOLA VÁLVULA CAMBIÓ PARA SIEMPRE LA HISTORIA DEL PETRÓLEO",
+    "carpeta": "assets/efemerides/1988-07-06-piper-alpha/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "7 JULIO": {
+    "id": "012",
+    "fecha": "7 JULIO",
+    "titular": "UN TREN FANTASMA DESTROZÓ EL PUEBLO MIENTRAS DORMÍAN",
+    "carpeta": "assets/efemerides/2013-07-07-lac-megantic/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "8 JULIO": {
+    "id": "013",
+    "fecha": "8 JULIO",
+    "titular": "EL TERRENO NO AVISA: CUATRO VIDAS BAJO LA TIERRA",
+    "carpeta": "assets/efemerides/1969-07-08-derrumbe-zanja-queens/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "9 JULIO": {
+    "id": "014",
+    "fecha": "9 JULIO",
+    "titular": "EL GAS INVISIBLE QUE CONVIRTIÓ LA PLANTA EN UNA TRAMPA",
+    "carpeta": "assets/efemerides/2015-07-09-fuga-amoniaco-frigorifico/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "10 JULIO": {
+    "id": "015",
+    "fecha": "10 JULIO",
+    "titular": "LA NUBE BLANCA QUE CAMBIÓ LA SEGURIDAD QUÍMICA EN EUROPA",
+    "carpeta": "assets/efemerides/1976-07-10-desastre-seveso/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "11 JULIO": {
+    "id": "016",
+    "fecha": "11 JULIO",
+    "titular": "EL EFECTO PUENTE: ATRAPADO EN SEGUNDOS POR EL CEREAL",
+    "carpeta": "assets/efemerides/2013-07-11-atrapamiento-silo-granos/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "12 JULIO": {
+    "id": "017",
+    "fecha": "12 JULIO",
+    "titular": "CONFIAR EN UN SENSOR COSTÓ LA VIDA EN LA PRENSA",
+    "carpeta": "assets/efemerides/2018-07-12-prensa-hidraulica-loto/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "13 JULIO": {
+    "id": "018",
+    "fecha": "13 JULIO",
+    "titular": "UN SEGUNDO DESCONECTADO FUE LA DIFERENCIA ENTRE LA VIDA Y LA CAÍDA",
+    "carpeta": "assets/efemerides/2012-07-13-caida-altura-estructura-metalica/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "14 JULIO": {
+    "id": "019",
+    "fecha": "14 JULIO",
+    "titular": "EL EFECTO CASCADA: TRES COMPAÑEROS FALLECIDOS POR UN RESCATE IMPROVISADO",
+    "carpeta": "assets/efemerides/2019-07-14-intoxicacion-camara-septica/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "15 JULIO": {
+    "id": "020",
+    "fecha": "15 JULIO",
+    "titular": "LA VÁLVULA BLOQUEADA DESATÓ EL INFIERNO EN LA REFINERÍA",
+    "carpeta": "assets/efemerides/1973-07-15-explosion-refineria-chiba/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "16 JULIO": {
+    "id": "021",
+    "fecha": "16 JULIO",
+    "titular": "EL ARCO ELÉCTRICO INVISIBLE QUE MATÓ A DISTANCIA",
+    "carpeta": "assets/efemerides/2016-07-16-electrocucion-grua-pluma/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "17 JULIO": {
+    "id": "022",
+    "fecha": "17 JULIO",
+    "titular": "UN CAMBIO DE DISEÑO EN OBRA PROVOCÓ EL COLAPSO MORTAL",
+    "carpeta": "assets/efemerides/1981-07-17-colapso-hyatt-regency/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "18 JULIO": {
+    "id": "023",
+    "fecha": "18 JULIO",
+    "titular": "LA SOLDADURA SIN ALIVIO TÉRMICO QUE FRACTURÓ LA PLANTA",
+    "carpeta": "assets/efemerides/1984-07-18-explosion-recipiente-presion-gas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "19 JULIO": {
+    "id": "024",
+    "fecha": "19 JULIO",
+    "titular": "UNA ESLINGA SIN PROTECCIÓN Y LA LÍNEA DE FUEGO MORTAL",
+    "carpeta": "assets/efemerides/2017-07-19-caida-carga-suspendida-izaje/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "20 JULIO": {
+    "id": "025",
+    "fecha": "20 JULIO",
+    "titular": "EL PARQUE DE TANQUES QUE ARDIÓ POR FALTA DE INERTIZACIÓN",
+    "carpeta": "assets/efemerides/1991-07-20-explosion-tanques-coode-island/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "21 JULIO": {
+    "id": "026",
+    "fecha": "21 JULIO",
+    "titular": "METER LA MANO EN EL SINFÍN: UN ATAJO QUE COSTÓ UN MIEMBRO",
+    "carpeta": "assets/efemerides/2016-07-21-atrapamiento-sinfin-agricola/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "22 JULIO": {
+    "id": "027",
+    "fecha": "22 JULIO",
+    "titular": "LA FUGA EN EL ARRANQUE QUE DETONÓ LA ESTACIÓN DE GAS",
+    "carpeta": "assets/efemerides/2004-07-22-explosion-gasoducto-compresora/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "23 JULIO": {
+    "id": "028",
+    "fecha": "23 JULIO",
+    "titular": "LA TORRE DE AMINAS QUE ESTALLÓ COMO UN MISIL",
+    "carpeta": "assets/efemerides/1984-07-23-explosion-refineria-union-oil/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "24 JULIO": {
+    "id": "029",
+    "fecha": "24 JULIO",
+    "titular": "UN BARBIJO COMÚN FRENTE A UNA NUBE MORTAL DE SOLVENTES",
+    "carpeta": "assets/efemerides/2018-07-24-intoxicacion-solventes-pintura/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "25 JULIO": {
+    "id": "030",
+    "fecha": "25 JULIO",
+    "titular": "IGNORAR LAS ALARMAS: DIECISIETE HORAS BOMBEANDO CRUDO AL RÍO",
+    "carpeta": "assets/efemerides/2010-07-25-derrame-oleoducto-enbridge/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "26 JULIO": {
+    "id": "031",
+    "fecha": "26 JULIO",
+    "titular": "PISAR SOBRE LO INVISIBLE: LA CHAPA PLÁSTICA QUE CEDIO AL VACÍO",
+    "carpeta": "assets/efemerides/2015-07-26-caida-techo-chapa-traslucida/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "27 JULIO": {
+    "id": "032",
+    "fecha": "27 JULIO",
+    "titular": "EL RELÁMPAGO EN EL TABLERO: EL ARCO ELÉCTRICO QUE CONSUMIÓ TODO",
+    "carpeta": "assets/efemerides/2019-07-27-arco-electrico-tablero-tension/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "28 JULIO": {
+    "id": "033",
+    "fecha": "28 JULIO",
+    "titular": "EL VAGÓN CISTERNA AL SOL QUE DETONÓ LA QUÍMICA BASF",
+    "carpeta": "assets/efemerides/1948-07-28-explosion-basf-ludwigshafen/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "29 JULIO": {
+    "id": "034",
+    "fecha": "29 JULIO",
+    "titular": "EL COLAPSO DEL ANDAMIO: SOBRECARGA Y FALTA DE ANCLAJE",
+    "carpeta": "assets/efemerides/2017-07-29-derrumbe-andamio-obra-civil/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "30 JULIO": {
+    "id": "035",
+    "fecha": "30 JULIO",
+    "titular": "SOLDAR UN TANQUE VACÍO: LA TRAMPA MORTAL DE LOS VAPORES",
+    "carpeta": "assets/efemerides/2014-07-30-explosion-trabajo-caliente-tanque/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "31 JULIO": {
+    "id": "036",
+    "fecha": "31 JULIO",
+    "titular": "EL RÍO INVISIBLE DE PROPILENO QUE DETONÓ LA CIUDAD",
+    "carpeta": "assets/efemerides/2014-07-31-explosiones-ductos-kaohsiung/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "01 AGOSTO": {
+    "id": "037",
+    "fecha": "01 AGOSTO",
+    "titular": "EL ATAJO EN LA SIERRA CIRCULAR: UN SEGUNDO, UNA VIDA CAMBIADA",
+    "carpeta": "assets/efemerides/2018-08-01-amputacion-sierra-circular-banco/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "02 AGOSTO": {
+    "id": "038",
+    "fecha": "02 AGOSTO",
+    "titular": "LA NUBE AMARILLA DE CLORO: CUANDO FALLA EL MANIFOLD",
+    "carpeta": "assets/efemerides/2005-08-02-fuga-cloro-gas-potabilizadora/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "03 AGOSTO": {
+    "id": "039",
+    "fecha": "03 AGOSTO",
+    "titular": "CARGA ELEVADA Y GIRO BRUSCO: EL VUELCO DEL AUTOELEVADOR",
+    "carpeta": "assets/efemerides/2016-08-03-vuelco-autoelevador-patio-logistica/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "04 AGOSTO": {
+    "id": "040",
+    "fecha": "04 AGOSTO",
+    "titular": "DOS MIL SETECIENTAS TONELADAS OLVIDADAS: LA DETONACIÓN DE BEIRUT",
+    "carpeta": "assets/efemerides/2020-08-04-explosion-puerto-beirut/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "05 AGOSTO": {
+    "id": "041",
+    "fecha": "05 AGOSTO",
+    "titular": "EL MEGABLOQUE DE LA MINA SAN JOSÉ: 33 VIDAS A 700 METROS",
+    "carpeta": "assets/efemerides/2010-08-05-derrumbe-mina-san-jose-chile/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "06 AGOSTO": {
+    "id": "042",
+    "fecha": "06 AGOSTO",
+    "titular": "LA TUBERÍA ADELGAZADA AL LÍMITE: EL INCENDIO DE CHEVRON RICHMOND",
+    "carpeta": "assets/efemerides/2012-08-06-incendio-refineria-chevron-richmond/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "07 AGOSTO": {
+    "id": "043",
+    "fecha": "07 AGOSTO",
+    "titular": "EL SOBREALCANCE EN LA ESCALERA: LA ILUSIÓN DE ESTABILIDAD",
+    "carpeta": "assets/efemerides/2018-08-07-caida-escalera-portatil-mantenimiento/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "08 AGOSTO": {
+    "id": "044",
+    "fecha": "08 AGOSTO",
+    "titular": "LA VAGONETA FUERA DE LUGAR: EL INCENDIO DE BOIS DU CAZIER",
+    "carpeta": "assets/efemerides/1956-08-08-desastre-minero-bois-du-cazier/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "09 AGOSTO": {
+    "id": "045",
+    "fecha": "09 AGOSTO",
+    "titular": "LA ONDA DE CHOQUE DEL ARO: EXPLOSIÓN EN EL TALLER DE NEUMÁTICOS",
+    "carpeta": "assets/efemerides/2017-08-09-explosion-neumatico-gigante-taller/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "10 AGOSTO": {
+    "id": "046",
+    "fecha": "10 AGOSTO",
+    "titular": "EL TRASVASE PROHIBIDO: LA BLEVE DE SUNRISE PROPANE",
+    "carpeta": "assets/efemerides/2008-08-10-explosion-propano-sunrise-toronto/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "11 AGOSTO": {
+    "id": "047",
+    "fecha": "11 AGOSTO",
+    "titular": "LA TELA ATRAPADA EN EL RODILLO: CUANDO LA MÁQUINA NO ESPERA",
+    "carpeta": "assets/efemerides/2019-08-11-atrapamiento-rodillos-cinta-transportadora/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "12 AGOSTO": {
+    "id": "048",
+    "fecha": "12 AGOSTO",
+    "titular": "EL AGUA SOBRE EL FUEGO EQUIVOCADO: EL CATACLISMO DE TIANJIN",
+    "carpeta": "assets/efemerides/2015-08-12-explosiones-puerto-tianjin-quimicos/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "13 AGOSTO": {
+    "id": "049",
+    "fecha": "13 AGOSTO",
+    "titular": "EL COLAPSO TÉRMICO EN LA ZANJA: CUANDO EL CUERPO DICE BASTA",
+    "carpeta": "assets/efemerides/2016-08-13-golpe-calor-severo-cuadrilla-gasoducto/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "14 AGOSTO": {
+    "id": "050",
+    "fecha": "14 AGOSTO",
+    "titular": "EXPLOSIÓN EN LA CÁMARA DE TORPEDOS: LA CADENA DE FALLAS DEL SINDHURAKSHAK",
+    "carpeta": "assets/efemerides/2013-08-14-explosion-submarino-sindhurakshak/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "15 AGOSTO": {
+    "id": "051",
+    "fecha": "15 AGOSTO",
+    "titular": "EL DISCO QUE SE VOLVIÓ METRALLA: LA AMOLADORA SIN GUARDA",
+    "carpeta": "assets/efemerides/2018-08-15-proyeccion-disco-amoladora-angular/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "16 AGOSTO": {
+    "id": "052",
+    "fecha": "16 AGOSTO",
+    "titular": "EL ASESINO SILENCIOSO DEL LODO: LA TRAMPA DEL SULFHÍDRICO",
+    "carpeta": "assets/efemerides/2014-08-16-intoxicacion-acido-sulfhidrico-lodos/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "17 AGOSTO": {
+    "id": "053",
+    "fecha": "17 AGOSTO",
+    "titular": "LA ROTURA DE LA TURBINA DOS: EL DESASTRE DE SAYANO-SHÚSHENSKAYA",
+    "carpeta": "assets/efemerides/2009-08-17-accidente-hidroelectrica-sayano-shushenskaya/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "18 AGOSTO": {
+    "id": "054",
+    "fecha": "18 AGOSTO",
+    "titular": "PUNTO CIEGO Y RETROCESO: EL ATROPELLO EN LA OBRA VIAL",
+    "carpeta": "assets/efemerides/2017-08-18-atropello-retroceso-camion-volcador-obra/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "19 AGOSTO": {
+    "id": "055",
+    "fecha": "19 AGOSTO",
+    "titular": "ÁCIDOS Y ÁLCALIS EN EL MISMO TANQUE: LA REACCIÓN IMPREVISTA",
+    "carpeta": "assets/efemerides/1996-08-19-incompatibilidad-quimica-residuos-industriales/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "20 AGOSTO": {
+    "id": "056",
+    "fecha": "20 AGOSTO",
+    "titular": "EL HUECO EN LA PENUMBRA: LA CAÍDA EN LA FOSA DEL TALLER",
+    "carpeta": "assets/efemerides/2015-08-20-caida-fosa-mantenimiento-taller-mecanico/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "21 AGOSTO": {
+    "id": "057",
+    "fecha": "21 AGOSTO",
+    "titular": "EL ALIENTO DE LA MONTAÑA: LA ASFIXIA MASIVA DEL LAGO NYOS",
+    "carpeta": "assets/efemerides/1986-08-21-desastre-lago-nyos-asfixia-co2/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "22 AGOSTO": {
+    "id": "058",
+    "fecha": "22 AGOSTO",
+    "titular": "EL TRASVASE MANUAL: LA SALPICADURA DE SODA CÁUSTICA",
+    "carpeta": "assets/efemerides/2018-08-22-salpicadura-soda-caustica-trasvase-tambores/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "23 AGOSTO": {
+    "id": "059",
+    "fecha": "23 AGOSTO",
+    "titular": "LA CHISPA INVISIBLE: ESTÁTICA EN EL TRASVASE DE SOLVENTES",
+    "carpeta": "assets/efemerides/2000-08-23-estatica-trasvase-solventes-inflamables/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "24 AGOSTO": {
+    "id": "060",
+    "fecha": "24 AGOSTO",
+    "titular": "EL PIE EN EL PEDAL: EL ATRAPAMIENTO EN LA PLEGADORA",
+    "carpeta": "assets/efemerides/2019-08-24-atrapamiento-prensa-plegadora-pedal/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "25 AGOSTO": {
+    "id": "061",
+    "fecha": "25 AGOSTO",
+    "titular": "LA NUBE EN EL PATIO DE TANQUES: LA EXPLOSIÓN DE AMUAY",
+    "carpeta": "assets/efemerides/2012-08-25-explosion-refineria-amuay-gas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "26 AGOSTO": {
+    "id": "062",
+    "fecha": "26 AGOSTO",
+    "titular": "EL ARCO EN EL TENDIDO AÉREO: EL TRASLADO DEL ANDAMIO",
+    "carpeta": "assets/efemerides/2016-08-26-electrocucion-traslado-andamio-linea-aerea/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "27 AGOSTO": {
+    "id": "063",
+    "fecha": "27 AGOSTO",
+    "titular": "EL REACTOR QUE VOLÓ COMO UN COHETE: STANDARD OIL WHITING",
+    "carpeta": "assets/efemerides/1955-08-27-explosion-refineria-standard-oil-whiting/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "28 AGOSTO": {
+    "id": "064",
+    "fecha": "28 AGOSTO",
+    "titular": "EL TANQUE DE METOMILO QUE ESTALLÓ: BYPASS EN BAYER",
+    "carpeta": "assets/efemerides/2008-08-28-explosion-bayer-cropscience-institute/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "29 AGOSTO": {
+    "id": "065",
+    "fecha": "29 AGOSTO",
+    "titular": "LA TELA EN EL TORNO: EL ATRAPAMIENTO EN EL HUSILLO",
+    "carpeta": "assets/efemerides/2018-08-29-atrapamiento-torno-paralelo-taller/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "30 AGOSTO": {
+    "id": "066",
+    "fecha": "30 AGOSTO",
+    "titular": "EL SOCAVAMIENTO DEL MURO: EL COLAPSO EN LA DEMOLICIÓN",
+    "carpeta": "assets/efemerides/2017-08-30-derrumbe-pared-demolicion-obra/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "31 AGOSTO": {
+    "id": "067",
+    "fecha": "31 AGOSTO",
+    "titular": "EL GAS INVISIBLE DEL SILO: LA INTOXICACIÓN POR FOSFINA",
+    "carpeta": "assets/efemerides/2016-08-31-intoxicacion-fosfina-fumigacion-granos/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "01 SEPTIEMBRE": {
+    "id": "068",
+    "fecha": "01 SEPTIEMBRE",
+    "titular": "EL TRAMO MUERTO EN LA TUBERÍA: LA EXPLOSIÓN DE LA MEDE",
+    "carpeta": "assets/efemerides/1992-09-01-explosion-refineria-la-mede-dead-legs/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "02 SEPTIEMBRE": {
+    "id": "069",
+    "fecha": "02 SEPTIEMBRE",
+    "titular": "EL EFECTO CATAPULTA: LA CAÍDA DESDE LA PLATAFORMA ELEVADORA",
+    "carpeta": "assets/efemerides/2019-09-02-caida-plataforma-elevadora-pemp-catapulta/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "03 SEPTIEMBRE": {
+    "id": "070",
+    "fecha": "03 SEPTIEMBRE",
+    "titular": "PUERTAS CON CANDADO EN EL INFIERNO: IMPERIAL FOOD PRODUCTS",
+    "carpeta": "assets/efemerides/1991-09-03-incendio-imperial-food-puertas-bloqueadas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "04 SEPTIEMBRE": {
+    "id": "071",
+    "fecha": "04 SEPTIEMBRE",
+    "titular": "AGUA Y ELECTRICIDAD: LA HIDROLAVADORA SIN DISYUNTOR",
+    "carpeta": "assets/efemerides/2018-09-04-electrocucion-hidrolavadora-piso-humedo/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "05 SEPTIEMBRE": {
+    "id": "072",
+    "fecha": "05 SEPTIEMBRE",
+    "titular": "EL DESTELLO Y LA ESCORIA: LA LESIÓN OCULAR EN SOLDADURA",
+    "carpeta": "assets/efemerides/2015-09-05-lesion-ocular-proyeccion-escoria-soldadura/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "06 SEPTIEMBRE": {
+    "id": "073",
+    "fecha": "06 SEPTIEMBRE",
+    "titular": "LA NUBE QUE ARDIÓ: EXPLOSIÓN DE POLVO DE HARINA EN EL SILO",
+    "carpeta": "assets/efemerides/2017-09-06-explosion-polvo-harina-silo/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "07 SEPTIEMBRE": {
+    "id": "074",
+    "fecha": "07 SEPTIEMBRE",
+    "titular": "LA TOLVA QUE CAYÓ A PLOMO: EL MECÁNICO Y LA ENERGÍA CERO",
+    "carpeta": "assets/efemerides/2018-09-07-aplastamiento-tolva-hidraulica-loto/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "08 SEPTIEMBRE": {
+    "id": "075",
+    "fecha": "08 SEPTIEMBRE",
+    "titular": "EL REACTOR QUE SUPERÓ EL LÍMITE: DOW CHEMICAL PLAQUEMINE",
+    "carpeta": "assets/efemerides/1966-09-08-explosion-dow-chemical-plaquemine/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "09 SEPTIEMBRE": {
+    "id": "076",
+    "fecha": "09 SEPTIEMBRE",
+    "titular": "LA SOLDADURA OCULTA DE 1956: LA EXPLOSIÓN DE SAN BRUNO",
+    "carpeta": "assets/efemerides/2010-09-09-explosion-gasoducto-san-bruno/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "10 SEPTIEMBRE": {
+    "id": "077",
+    "fecha": "10 SEPTIEMBRE",
+    "titular": "EL TABLÓN QUEBRADO: LA CAÍDA EN LA PASARELA DE OBRA",
+    "carpeta": "assets/efemerides/2019-09-10-caida-tablon-pasarela-obra/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "11 SEPTIEMBRE": {
+    "id": "078",
+    "fecha": "11 SEPTIEMBRE",
+    "titular": "EL VIENTO Y LA PLUMA: EL COLAPSO DE LA GRÚA EN LA MECA",
+    "carpeta": "assets/efemerides/2015-09-11-colapso-grua-torre-la-meca/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "12 SEPTIEMBRE": {
+    "id": "079",
+    "fecha": "12 SEPTIEMBRE",
+    "titular": "EL MOTOR EN LA CISTERNA: LA ASFIXIA POR MONÓXIDO",
+    "carpeta": "assets/efemerides/2016-09-12-intoxicacion-monoxido-motobomba-cisterna/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "13 SEPTIEMBRE": {
+    "id": "080",
+    "fecha": "13 SEPTIEMBRE",
+    "titular": "EL LAZO CIEGO DE PRESIÓN: LAS EXPLOSIONES DE MERRIMACK VALLEY",
+    "carpeta": "assets/efemerides/2018-09-13-explosiones-gas-merrimack-valley/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "14 SEPTIEMBRE": {
+    "id": "081",
+    "fecha": "14 SEPTIEMBRE",
+    "titular": "LA CUCHILLA A DOS MANOS: AMPUTACIÓN EN LA GUILLOTINA",
+    "carpeta": "assets/efemerides/2017-09-14-amputacion-guillotina-corte-chapa/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "15 SEPTIEMBRE": {
+    "id": "082",
+    "fecha": "15 SEPTIEMBRE",
+    "titular": "EL CONTACTO CON EL TUBO VIVO: QUEMADURA EN SALA DE CALDERAS",
+    "carpeta": "assets/efemerides/2019-09-15-quemadura-linea-vapor-sala-calderas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "16 SEPTIEMBRE": {
+    "id": "083",
+    "fecha": "16 SEPTIEMBRE",
+    "titular": "GOLPE DE LÍQUIDO EN EL COMPRESOR: LA EXPLOSIÓN EN LA PLANTA DE GAS DE TEXAS",
+    "carpeta": "assets/efemerides/1961-09-16-explosion-planta-gas-scrubber-texas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "17 SEPTIEMBRE": {
+    "id": "084",
+    "fecha": "17 SEPTIEMBRE",
+    "titular": "LA PIRÁMIDE INESTABLE: APLASTAMIENTO POR CAÍDA DE ESTIBA EN DEPÓSITO",
+    "carpeta": "assets/efemerides/2018-09-17-aplastamiento-caida-estiba-deposito-logistico/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "18 SEPTIEMBRE": {
+    "id": "085",
+    "fecha": "18 SEPTIEMBRE",
+    "titular": "LA CHISPA EN EL POLVORÍN: EL DESASTRE PIROTÉCNICO DE SEEST",
+    "carpeta": "assets/efemerides/2004-09-18-desastre-pirotecnia-seest-kolding/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "19 SEPTIEMBRE": {
+    "id": "086",
+    "fecha": "19 SEPTIEMBRE",
+    "titular": "EL PESO INVISIBLE: COLAPSO ESTRUCTURAL POR SOBRECARGA EN SISMO",
+    "carpeta": "assets/efemerides/2017-09-19-derrumbe-edificio-industrial-sobrecarga-sismo-mexico/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "20 SEPTIEMBRE": {
+    "id": "087",
+    "fecha": "20 SEPTIEMBRE",
+    "titular": "EL GAS QUE MATA EN SILENCIO: INTOXICACIÓN POR VAPORES NITROSOS",
+    "carpeta": "assets/efemerides/2016-09-20-intoxicacion-vapores-nitrosos-decapado-tanques/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "21 SEPTIEMBRE": {
+    "id": "088",
+    "fecha": "21 SEPTIEMBRE",
+    "titular": "EL HANGAR 221: LA DETONACIÓN MASIVA DE AZF EN TOULOUSE",
+    "carpeta": "assets/efemerides/2001-09-21-explosion-planta-quimica-azf-toulouse/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "22 SEPTIEMBRE": {
+    "id": "089",
+    "fecha": "22 SEPTIEMBRE",
+    "titular": "LA TRAMPA DEL NEUTRO CORTADO: ELECTROCUCIÓN EN ALTURA",
+    "carpeta": "assets/efemerides/2018-09-22-electrocucion-cambio-luminaria-fase-neutro/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "23 SEPTIEMBRE": {
+    "id": "090",
+    "fecha": "23 SEPTIEMBRE",
+    "titular": "EL EFECTO VELA: LA RÁFAGA QUE DERRIBÓ AL TECHISTA",
+    "carpeta": "assets/efemerides/2015-09-23-caida-techo-efecto-vela-viento-chapa/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "24 SEPTIEMBRE": {
+    "id": "091",
+    "fecha": "24 SEPTIEMBRE",
+    "titular": "EL FILO HACIA EL CUERPO: CORTE SEVERO EN LÍNEA DE DESEMBALAJE",
+    "carpeta": "assets/efemerides/2019-09-24-corte-antebrazo-cuter-desembalaje/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "25 SEPTIEMBRE": {
+    "id": "092",
+    "fecha": "25 SEPTIEMBRE",
+    "titular": "FRACTURA A MENOS 48 GRADOS: EL DESASTRE DE ESSO LONGFORD",
+    "carpeta": "assets/efemerides/1998-09-25-explosion-planta-gas-esso-longford/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "26 SEPTIEMBRE": {
+    "id": "093",
+    "fecha": "26 SEPTIEMBRE",
+    "titular": "LA NUBE NEGRA SOBRE EL SENA: EL INCENDIO DE LUBRIZOL EN RUAN",
+    "carpeta": "assets/efemerides/2019-09-26-incendio-planta-quimica-lubrizol-ruan/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "27 SEPTIEMBRE": {
+    "id": "094",
+    "fecha": "27 SEPTIEMBRE",
+    "titular": "EL PUNTO CIEGO DEL TAMBOR: ATRAPAMIENTO EN CINTA TRANSPORTADORA",
+    "carpeta": "assets/efemerides/2017-09-27-atrapamiento-tambor-cola-cinta-transportadora-aridos/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "28 SEPTIEMBRE": {
+    "id": "095",
+    "fecha": "28 SEPTIEMBRE",
+    "titular": "EL PESO EN LA CORONA: DERRUMBE DE ZANJA POR ACOPIO AL BORDE",
+    "carpeta": "assets/efemerides/2015-09-28-derrumbe-zanja-acopio-borde-excavacion-cloacas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "29 SEPTIEMBRE": {
+    "id": "096",
+    "fecha": "29 SEPTIEMBRE",
+    "titular": "LA POLIMERIZACIÓN EN CADENA: LA EXPLOSIÓN DE NIPPON SHOKUBAI",
+    "carpeta": "assets/efemerides/2012-09-29-explosion-tanque-acido-acrilico-nippon-shokubai-himeji/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "30 SEPTIEMBRE": {
+    "id": "097",
+    "fecha": "30 SEPTIEMBRE",
+    "titular": "EL DESTELLO AZUL: EL ACCIDENTE DE CRITICIDAD DE TOKAIMURA",
+    "carpeta": "assets/efemerides/1999-09-30-accidente-criticidad-nuclear-tokaimura/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "01 OCTUBRE": {
+    "id": "098",
+    "fecha": "01 OCTUBRE",
+    "titular": "LA TRAMPA INVISIBLE: CAÍDA A TRAVÉS DE TECHO DE FIBROCEMENTO",
+    "carpeta": "assets/efemerides/2018-10-01-caida-techo-fibrocemento-fragil-canaletas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "02 OCTUBRE": {
+    "id": "099",
+    "fecha": "02 OCTUBRE",
+    "titular": "LA MEZCLA MORTAL: INTOXICACIÓN POR GAS CLORO EN VESTUARIOS",
+    "carpeta": "assets/efemerides/2016-10-02-intoxicacion-gas-cloro-mezcla-lavandina-acido-muriatico/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "03 OCTUBRE": {
+    "id": "100",
+    "fecha": "03 OCTUBRE",
+    "titular": "EL GATO QUE SE HUNDIÓ: VUELCO DE GRÚA MÓVIL EN MONTAJE",
+    "carpeta": "assets/efemerides/2014-10-03-vuelco-grua-movil-terreno-blando-estabilizadores/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "04 OCTUBRE": {
+    "id": "101",
+    "fecha": "04 OCTUBRE",
+    "titular": "LA GOTA QUE EXPLOTÓ: PROYECCIÓN DE METAL FUNDIDO EN FUNDICIÓN",
+    "carpeta": "assets/efemerides/2019-10-04-quemaduras-explosion-vapor-metal-fundido-molde-humedo/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "05 OCTUBRE": {
+    "id": "102",
+    "fecha": "05 OCTUBRE",
+    "titular": "ATRAPADOS EN EL TUBO: EL INCENDIO DE CABIN CREEK",
+    "carpeta": "assets/efemerides/2007-10-05-incendio-tuberia-forzada-cabin-creek-xcel-energy/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "06 OCTUBRE": {
+    "id": "103",
+    "fecha": "06 OCTUBRE",
+    "titular": "LA LÍNEA QUE CEDIO BAJO PRESIÓN: EXPLOSIÓN EN LA REFINERÍA IRVING OIL",
+    "carpeta": "assets/efemerides/2018-10-06-explosion-refineria-irving-oil-saint-john/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "07 OCTUBRE": {
+    "id": "104",
+    "fecha": "07 OCTUBRE",
+    "titular": "LA ONDA DE CHOQUE EN JAGUARIÚNA: EXPLOSIÓN EN AUSTIN POWDER",
+    "carpeta": "assets/efemerides/2014-10-07-explosion-fabrica-explosivos-austin-powder-jaguariuna/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "08 OCTUBRE": {
+    "id": "105",
+    "fecha": "08 OCTUBRE",
+    "titular": "EL SELLO ROTO EN LA UNIDAD DE COQUE: INCENDIO EN REFINERÍA PETRONOR",
+    "carpeta": "assets/efemerides/2018-10-08-incendio-bomba-coquizacion-refineria-petronor-muskiz/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "09 OCTUBRE": {
+    "id": "106",
+    "fecha": "09 OCTUBRE",
+    "titular": "EL COLAPSO DE LA CALDERA 4: EXPLOSIÓN EN LA CENTRAL ESKOM DUVHA",
+    "carpeta": "assets/efemerides/2013-10-09-explosion-caldera-unidad-4-central-eskom-duvha/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "10 OCTUBRE": {
+    "id": "107",
+    "fecha": "10 OCTUBRE",
+    "titular": "EL FUEGO ATÓMICO EN EL NÚCLEO: EL DESASTRE NUCLEAR DE WINDSCALE",
+    "carpeta": "assets/efemerides/1957-10-10-incendio-nuclear-windscale-sellafield-ukaea/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "11 OCTUBRE": {
+    "id": "108",
+    "fecha": "11 OCTUBRE",
+    "titular": "EL APUNTALAMIENTO QUE CEDIO: DERRUMBE DE EDIFICIO EN CÓRDOBA",
+    "carpeta": "assets/efemerides/2019-10-11-derrumbe-losa-edificio-av-san-martin-cordoba/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "12 OCTUBRE": {
+    "id": "109",
+    "fecha": "12 OCTUBRE",
+    "titular": "EL CALOR EN LA CABEZA DEL ELEVADOR: EXPLOSIÓN DE POLVO EN IOWA",
+    "carpeta": "assets/efemerides/2013-10-12-explosion-polvo-elevador-cangilones-silo-iowa/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "13 OCTUBRE": {
+    "id": "110",
+    "fecha": "13 OCTUBRE",
+    "titular": "LA CÁMARA SILENCIOSA: DOBLE FATALIDAD EN ALCANTARILLA DE OHIO",
+    "carpeta": "assets/efemerides/2014-10-13-fatalidad-espacio-confinado-camara-cloacal-ohio/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "14 OCTUBRE": {
+    "id": "111",
+    "fecha": "14 OCTUBRE",
+    "titular": "LA REACCIÓN EN EL TANQUE DE DESCARGA: EXPLOSIÓN EN ROMULUS",
+    "carpeta": "assets/efemerides/2011-10-14-explosion-tanque-residuos-eq-recovery-romulus/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "15 OCTUBRE": {
+    "id": "112",
+    "fecha": "15 OCTUBRE",
+    "titular": "LAS CUATRO VIDAS EN EL EDIFICIO CERRADO: LA TRAGEDIA DE DUPONT LA PORTE",
+    "carpeta": "assets/efemerides/2014-10-15-fuga-toxica-metil-mercaptano-dupont-la-porte/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "16 OCTUBRE": {
+    "id": "113",
+    "fecha": "16 OCTUBRE",
+    "titular": "LA PRESIÓN ATRAPADA EN EL COLECTOR: EXPLOSIÓN EN WILLIAMS GIBSON",
+    "carpeta": "assets/efemerides/2015-10-16-explosion-estacion-compresora-williams-gibson-luisiana/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "17 OCTUBRE": {
+    "id": "114",
+    "fecha": "17 OCTUBRE",
+    "titular": "LA PARED QUE SEPULTÓ LA CUADRILLA: DERRUMBE EN COLUMBUS",
+    "carpeta": "assets/efemerides/2007-10-17-derrumbe-zanja-saneamiento-cj-mahan-columbus-ohio/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "18 OCTUBRE": {
+    "id": "115",
+    "fecha": "18 OCTUBRE",
+    "titular": "EL GAS OCULTO EN LA LÍNEA: INCENDIO EN KANTO DENKA KOGYO",
+    "carpeta": "assets/efemerides/2019-10-18-incendio-gases-reactivos-kanto-denka-shibukawa/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "19 OCTUBRE": {
+    "id": "116",
+    "fecha": "19 OCTUBRE",
+    "titular": "EL PRE-BARRIDO OMITIDO: EXPLOSIÓN EN CONAGRA FOODS GARNER",
+    "carpeta": "assets/efemerides/2016-10-19-explosion-caldera-gas-conagra-foods-garner/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "20 OCTUBRE": {
+    "id": "117",
+    "fecha": "20 OCTUBRE",
+    "titular": "EL RADIO CRÍTICO DE LA PLUMA: VUELCO DE BARNHART CRANE",
+    "carpeta": "assets/efemerides/2014-10-20-vuelco-grua-movil-barnhart-crane-memphis/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "21 OCTUBRE": {
+    "id": "118",
+    "fecha": "21 OCTUBRE",
+    "titular": "LA MONTAÑA QUE BAJÓ A LA ALDEA: EL DESASTRE DE ABERFAN",
+    "carpeta": "assets/efemerides/1966-10-21-desastre-escombrera-aberfan-merthyr-vale/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "22 OCTUBRE": {
+    "id": "119",
+    "fecha": "22 OCTUBRE",
+    "titular": "EL CICLO QUE NO ESPERÓ: ATRAPAMIENTO EN PRENSA DE VENTRA",
+    "carpeta": "assets/efemerides/2015-10-22-atrapamiento-prensa-automotriz-ventra-evart-michigan/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "23 OCTUBRE": {
+    "id": "120",
+    "fecha": "23 OCTUBRE",
+    "titular": "LAS MANGUERAS CRUZADAS DE LA TRAGEDIA: EXPLOSIÓN EN PHILLIPS 66",
+    "carpeta": "assets/efemerides/1989-10-23-explosion-complejo-petroquimico-phillips-66-pasadena/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "24 OCTUBRE": {
+    "id": "121",
+    "fecha": "24 OCTUBRE",
+    "titular": "LOS 480 VOLTIOS SIN BLOQUEO: ELECTROCUCIÓN EN TYSON FOODS",
+    "carpeta": "assets/efemerides/2017-10-24-electrocucion-motor-cinta-tyson-foods-shelbyville/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "25 OCTUBRE": {
+    "id": "122",
+    "fecha": "25 OCTUBRE",
+    "titular": "EL CANAL QUE SE QUEDÓ SIN AGUA: LA TRAGEDIA DE DREAMWORLD",
+    "carpeta": "assets/efemerides/2016-10-25-accidente-atraccion-mecanica-dreamworld-queensland/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "26 OCTUBRE": {
+    "id": "123",
+    "fecha": "26 OCTUBRE",
+    "titular": "LA BARANDA QUE FALTABA: CAÍDA EN BAKER CONCRETE AUSTIN",
+    "carpeta": "assets/efemerides/2018-10-26-caida-andamio-baker-concrete-austin-texas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "27 OCTUBRE": {
+    "id": "124",
+    "fecha": "27 OCTUBRE",
+    "titular": "LA NUBE QUE ARDIÓ EN CAMBRIA: EXPLOSIÓN EN DIDION MILLING",
+    "carpeta": "assets/efemerides/2015-10-27-explosion-polvo-maiz-didion-milling-cambria-wisconsin/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "28 OCTUBRE": {
+    "id": "125",
+    "fecha": "28 OCTUBRE",
+    "titular": "LA PÉRDIDA DE FRÍO CRÍTICO: INCENDIO EN ARKEMA CROSBY",
+    "carpeta": "assets/efemerides/2011-10-28-explosion-peroxidos-organicos-arkema-crosby-texas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "29 OCTUBRE": {
+    "id": "126",
+    "fecha": "29 OCTUBRE",
+    "titular": "EL GAS ASESINO EN EL TÚNEL: INTOXICACIÓN EN GERDAU MONROE",
+    "carpeta": "assets/efemerides/2018-10-29-intoxicacion-monoxido-galeria-gerdau-monroe-michigan/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "30 OCTUBRE": {
+    "id": "127",
+    "fecha": "30 OCTUBRE",
+    "titular": "EL RESGUARDO RETIRADO EN MARCHA: ATRAPAMIENTO EN CEMEX",
+    "carpeta": "assets/efemerides/2017-10-30-atrapamiento-cinta-transportadora-cemex-victorville/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "31 OCTUBRE": {
+    "id": "128",
+    "fecha": "31 OCTUBRE",
+    "titular": "EL DIENTE DE LA EXCAVADORA: EXPLOSIÓN EN COLONIAL PIPELINE",
+    "carpeta": "assets/efemerides/2016-10-31-explosion-gasoducto-colonial-pipeline-helena-alabama/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "01 NOVIEMBRE": {
+    "id": "129",
+    "fecha": "01 NOVIEMBRE",
+    "titular": "LA MAREA ROJA EN EL RIN: EL DESASTRE QUÍMICO DE SANDOZ",
+    "carpeta": "assets/efemerides/1986-11-01-incendio-quimico-sandoz-schweizerhalle-rio-rin/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "02 NOVIEMBRE": {
+    "id": "130",
+    "fecha": "02 NOVIEMBRE",
+    "titular": "EL PUNTO CIEGO DE LA CARGA: ATROPELLO EN XPO LOGISTICS",
+    "carpeta": "assets/efemerides/2016-11-02-atropello-autoelevador-xPO-logistics-new-jersey/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "03 NOVIEMBRE": {
+    "id": "131",
+    "fecha": "03 NOVIEMBRE",
+    "titular": "LA NUBE TÓXICA EN EL VALLE: EXPLOSIÓN EN RHONE-POULENC",
+    "carpeta": "assets/efemerides/1992-11-03-explosion-planta-quimica-rhone-poulenc-institute/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "04 NOVIEMBRE": {
+    "id": "132",
+    "fecha": "04 NOVIEMBRE",
+    "titular": "EL ARCO EN EL TENDIDO AÉREO: ELECTROCUCIÓN EN MASTEC",
+    "carpeta": "assets/efemerides/2018-11-04-electrocucion-grua-articulada-mastec-florida/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "05 NOVIEMBRE": {
+    "id": "133",
+    "fecha": "05 NOVIEMBRE",
+    "titular": "LA OLA DE LODO EN MINAS GERAIS: EL COLAPSO DE SAMARCO EN MARIANA",
+    "carpeta": "assets/efemerides/2015-11-05-colapso-presa-relaves-fundao-samarco-mariana/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "06 NOVIEMBRE": {
+    "id": "134",
+    "fecha": "06 NOVIEMBRE",
+    "titular": "LA BOBINA QUE SE DESENGANCHÓ: ACCIDENTE EN NUCOR STEEL",
+    "carpeta": "assets/efemerides/2018-11-06-caida-bobina-acero-grua-puente-nucor-steel-arkansas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "07 NOVIEMBRE": {
+    "id": "135",
+    "fecha": "07 NOVIEMBRE",
+    "titular": "EL GAS AMARGO EN EL CABEZAL: INTOXICACIÓN EN PEMEX VERACRUZ",
+    "carpeta": "assets/efemerides/2017-11-07-intoxicacion-acido-sulfhidrico-pozo-pemex-veracruz/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "08 NOVIEMBRE": {
+    "id": "136",
+    "fecha": "08 NOVIEMBRE",
+    "titular": "EL COLAPSO Y LA INUNDACIÓN: TRAGEDIA DE ATLANTIC DRAIN EN BOSTON",
+    "carpeta": "assets/efemerides/2016-11-08-derrumbe-inundacion-zanja-atlantic-drain-boston/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "09 NOVIEMBRE": {
+    "id": "137",
+    "fecha": "09 NOVIEMBRE",
+    "titular": "LA PARADA QUE APAGÓ EL FRÍO: EXPLOSIÓN EN MITSUI CHEMICALS",
+    "carpeta": "assets/efemerides/2011-11-09-explosion-reactor-mitsui-chemicals-iwakuni/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "10 NOVIEMBRE": {
+    "id": "138",
+    "fecha": "10 NOVIEMBRE",
+    "titular": "LAS ASPAS EN LA TOLVA: ATRAPAMIENTO EN KELLOGG'S ROSSVILLE",
+    "carpeta": "assets/efemerides/2017-11-10-atrapamiento-mezcladora-kelloggs-rossville-tennessee/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "11 NOVIEMBRE": {
+    "id": "139",
+    "fecha": "11 NOVIEMBRE",
+    "titular": "LA TRAMPA DE FUEGO EN EL TÚNEL: LA TRAGEDIA DEL FUNICULAR DE KAPRUN",
+    "carpeta": "assets/efemerides/2000-11-11-incendio-funicular-subterraneo-kaprun-austria/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "12 NOVIEMBRE": {
+    "id": "140",
+    "fecha": "12 NOVIEMBRE",
+    "titular": "LA ESCARCHA EN LA CHAPA: CAÍDA EN CUBIERTA DE DENVER",
+    "carpeta": "assets/efemerides/2018-11-12-caida-techo-escarcha-roofing-contractors-denver/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "13 NOVIEMBRE": {
+    "id": "141",
+    "fecha": "13 NOVIEMBRE",
+    "titular": "EL TAPÓN EN LA TORRE DE NITRACIÓN: DESASTRE EN PETROCHINA JILIN",
+    "carpeta": "assets/efemerides/2005-11-13-explosiones-petroquimica-petrochina-jilin-rio-songhua/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "14 NOVIEMBRE": {
+    "id": "142",
+    "fecha": "14 NOVIEMBRE",
+    "titular": "EL CABLE BAJO EL AGUA A PRESIÓN: ELECTROCUCIÓN EN PILGRIM'S PRIDE",
+    "carpeta": "assets/efemerides/2016-11-14-electrocucion-bomba-sumergible-pilgrims-pride-chattanooga/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "15 NOVIEMBRE": {
+    "id": "143",
+    "fecha": "15 NOVIEMBRE",
+    "titular": "LA VÁLVULA EQUIVOCADA: FUGA DE CLORURO DE VINILO EN DUPONT LOUISVILLE",
+    "carpeta": "assets/efemerides/2004-11-15-fuga-cloruro-vinilo-dupont-louisville-kentucky/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "16 NOVIEMBRE": {
+    "id": "144",
+    "fecha": "16 NOVIEMBRE",
+    "titular": "LA PRENSA QUE NUNCA SE DETUVO: ATRAPAMIENTO EN WASTE MANAGEMENT",
+    "carpeta": "assets/efemerides/2017-11-16-atrapamiento-prensa-compactadora-waste-management-texas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "17 NOVIEMBRE": {
+    "id": "145",
+    "fecha": "17 NOVIEMBRE",
+    "titular": "EL PASO EN LA VIGA CIEGA: CAÍDA MORTAL EN STEEL ERECTORS CHARLOTTE",
+    "carpeta": "assets/efemerides/2018-11-17-caida-estructura-metalica-steel-erectors-charlotte-north-carolina/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "18 NOVIEMBRE": {
+    "id": "146",
+    "fecha": "18 NOVIEMBRE",
+    "titular": "LA LLAMARADA BAJO LOS PELDAÑOS: EL INCENDIO DE KING'S CROSS EN LONDRES",
+    "carpeta": "assets/efemerides/1987-11-18-incendio-escalera-mecanica-metro-kings-cross-londres/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "19 NOVIEMBRE": {
+    "id": "147",
+    "fecha": "19 NOVIEMBRE",
+    "titular": "EL INFIERNO DE SAN JUANICO: LA CADENA DE BLEVE EN PEMEX",
+    "carpeta": "assets/efemerides/1984-11-19-explosiones-glp-bleve-pemex-san-juan-ixhuatepec-san-juanico/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "20 NOVIEMBRE": {
+    "id": "148",
+    "fecha": "20 NOVIEMBRE",
+    "titular": "EL GAS SILENCIOSO EN LA CÁMARA: INTOXICACIÓN EN AGUAS DE ILLINOIS",
+    "carpeta": "assets/efemerides/2018-11-20-intoxicacion-monoxido-carbono-camara-bombeo-illinois/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "21 NOVIEMBRE": {
+    "id": "149",
+    "fecha": "21 NOVIEMBRE",
+    "titular": "EL JARDÍN EN EL TECHO: EL COLAPSO DEL SUPERMERCADO MAXIMA EN RIGA",
+    "carpeta": "assets/efemerides/2013-11-21-derrumbe-techo-supermercado-maxima-riga-letonia/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "22 NOVIEMBRE": {
+    "id": "150",
+    "fecha": "22 NOVIEMBRE",
+    "titular": "EL RÍO NEGRO EN EL DRENAJE: LA EXPLOSIÓN DE SINOPEC EN QINGDAO",
+    "carpeta": "assets/efemerides/2013-11-22-explosiones-oleoducto-sinopec-alcantarillado-qingdao-china/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "23 NOVIEMBRE": {
+    "id": "151",
+    "fecha": "23 NOVIEMBRE",
+    "titular": "LA BARRA OCULTA A 480 VOLTIOS: ELECTROCUCIÓN EN CARGILL NEBRASKA",
+    "carpeta": "assets/efemerides/2017-11-23-electrocucion-mantenimiento-ccm-cargill-nebraska/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "24 NOVIEMBRE": {
+    "id": "152",
+    "fecha": "24 NOVIEMBRE",
+    "titular": "LA RAMPA QUE CEDIO EL EJE: VUELCO DE GRÚA DE ORUGAS EN SKANSKA NY",
+    "carpeta": "assets/efemerides/2015-11-24-vuelco-grua-orugas-rampa-skanska-nueva-york/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "25 NOVIEMBRE": {
+    "id": "153",
+    "fecha": "25 NOVIEMBRE",
+    "titular": "EL GASÓMETRO AGRIETADO: LA EXPLOSIÓN DE CLORURO DE VINILO EN ZHANGJIAKOU",
+    "carpeta": "assets/efemerides/2018-11-25-explosion-cloruro-vinilo-hebei-shenghua-chemical-zhangjiakou/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "26 NOVIEMBRE": {
+    "id": "154",
+    "fecha": "26 NOVIEMBRE",
+    "titular": "EL SENSOR PUENTEADO: ATRAPAMIENTO EN LA LÍNEA DE REFRESCO",
+    "carpeta": "assets/efemerides/2018-11-26-atrapamiento-paletizadora-refresco-beverages-new-jersey/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "27 NOVIEMBRE": {
+    "id": "155",
+    "fecha": "27 NOVIEMBRE",
+    "titular": "LA ZANJA EN ARENA VIVA: EL COLAPSO DE MORALES CONSTRUCTION",
+    "carpeta": "assets/efemerides/2018-11-27-derrumbe-zanja-morales-construction-texas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "28 NOVIEMBRE": {
+    "id": "156",
+    "fecha": "28 NOVIEMBRE",
+    "titular": "LA PRESIÓN TRABADA: SOBREPRESIÓN EN PETROBRAS REPLAN PAULÍNIA",
+    "carpeta": "assets/efemerides/2015-11-28-explosion-unidad-destilacion-petrobras-replan-paulinia/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "29 NOVIEMBRE": {
+    "id": "157",
+    "fecha": "29 NOVIEMBRE",
+    "titular": "EL BORDE VACÍO: CAÍDA MORTAL EN EL CENTRO LOGÍSTICO DE AMAZON",
+    "carpeta": "assets/efemerides/2017-11-29-caida-cubierta-planta-logistica-amazon-indiana/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "30 NOVIEMBRE": {
+    "id": "158",
+    "fecha": "30 NOVIEMBRE",
+    "titular": "LA NUBE EN EL ENVASE: EXPLOSIÓN DE AEROSOLES EN ATI JOHANNESBURGO",
+    "carpeta": "assets/efemerides/1987-11-30-explosion-aerosoles-propano-ati-johannesburgo-sudafrica/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "01 DICIEMBRE": {
+    "id": "159",
+    "fecha": "01 DICIEMBRE",
+    "titular": "EL FILTRO SATURADO: INTOXICACIÓN EN INDUSTRIAL TANK CLEANING",
+    "carpeta": "assets/efemerides/2017-12-01-intoxicacion-vapores-tanque-industrial-tank-cleaning-luisiana/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "02 DICIEMBRE": {
+    "id": "160",
+    "fecha": "02 DICIEMBRE",
+    "titular": "LA NOCHE DEL GAS EN BHOPAL: EL DESASTRE DE UNION CARBIDE",
+    "carpeta": "assets/efemerides/1984-12-02-desastre-quimico-isocianato-metilo-union-carbide-bhopal-india/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "03 DICIEMBRE": {
+    "id": "161",
+    "fecha": "03 DICIEMBRE",
+    "titular": "EL TERMINAL EXPUESTO A 480V: ELECTROCUCIÓN EN TYSON FOODS",
+    "carpeta": "assets/efemerides/2018-12-03-electrocucion-gabinete-control-tyson-foods-arkansas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "04 DICIEMBRE": {
+    "id": "162",
+    "fecha": "04 DICIEMBRE",
+    "titular": "EL GIRO EN EL MUELLE: VUELCO DE AUTOELEVADOR EN SYSCO CALIFORNIA",
+    "carpeta": "assets/efemerides/2016-12-04-vuelco-autoelevador-muelle-carga-sysco-california/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "05 DICIEMBRE": {
+    "id": "163",
+    "fecha": "05 DICIEMBRE",
+    "titular": "EL GAS RESIDUAL: LA CRISIS DE NEUTRALIZACIÓN TRAS LA TRAGEDIA DE BHOPAL",
+    "carpeta": "assets/efemerides/1984-12-05-crisis-sanitaria-neutralizacion-union-carbide-bhopal-india/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "06 DICIEMBRE": {
+    "id": "164",
+    "fecha": "06 DICIEMBRE",
+    "titular": "EL COLOSO EN LLAMAS: LA DEVASTADORA EXPLOSIÓN NAVAL DE HALIFAX",
+    "carpeta": "assets/efemerides/1917-12-06-colision-buques-ss-mont-blanc-ss-imo-explosion-halifax/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "07 DICIEMBRE": {
+    "id": "165",
+    "fecha": "07 DICIEMBRE",
+    "titular": "LA TRAMPA VERTICAL: EL MORTAL INCENDIO DEL HOTEL WINECOFF EN ATLANTA",
+    "carpeta": "assets/efemerides/1946-12-07-incendio-escalera-unica-hotel-winecoff-atlanta/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "08 DICIEMBRE": {
+    "id": "166",
+    "fecha": "08 DICIEMBRE",
+    "titular": "EL REACTOR DE MAMONAL: EXPLOSIÓN EN LA PLANTA DE UREA DE ABOCOL",
+    "carpeta": "assets/efemerides/1977-12-08-explosion-reactor-urea-amoniaco-abocol-cartagena-colombia/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "09 DICIEMBRE": {
+    "id": "167",
+    "fecha": "09 DICIEMBRE",
+    "titular": "EL CRAQUEO DESBORDADO: EXPLOSIÓN EN LA REFINERÍA BAYWAY DE HUMBLE OIL",
+    "carpeta": "assets/efemerides/1970-12-09-explosion-craqueo-catalitico-humble-oil-bayway-linden/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "10 DICIEMBRE": {
+    "id": "168",
+    "fecha": "10 DICIEMBRE",
+    "titular": "LA CAÍDA EN EL OCÉANO: EXPLOSIÓN Y EVACUACIÓN FALLIDA EN ENCHOVA CENTRAL",
+    "carpeta": "assets/efemerides/1984-12-10-explosion-evacuacion-bote-salvavidas-petrobras-enchova-central/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "11 DICIEMBRE": {
+    "id": "169",
+    "fecha": "11 DICIEMBRE",
+    "titular": "EL REBALSE INVISIBLE: LA MONSTRUOSA DETONACIÓN EN LA TERMINAL DE BUNCEFIELD",
+    "carpeta": "assets/efemerides/2005-12-11-sobrellenado-gasolina-explosion-nube-vapor-total-buncefield/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "12 DICIEMBRE": {
+    "id": "170",
+    "fecha": "12 DICIEMBRE",
+    "titular": "EL CABLE SUELTO: LA TRIPLE COLISIÓN FERROVIARIA DE CLAPHAM JUNCTION",
+    "carpeta": "assets/efemerides/1988-12-12-falla-cableado-senalizacion-triple-colision-trenes-clapham-junction/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "13 DICIEMBRE": {
+    "id": "171",
+    "fecha": "13 DICIEMBRE",
+    "titular": "EL REACTOR ACIDIFICADO: EXPLOSIÓN DE NITRATO DE AMONIO EN TERRA INDUSTRIES",
+    "carpeta": "assets/efemerides/1994-12-13-explosion-neutralizador-nitrato-amonio-terra-industries-port-neal/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "14 DICIEMBRE": {
+    "id": "172",
+    "fecha": "14 DICIEMBRE",
+    "titular": "LA NUBE PESADA: INCENDIO Y EXPLOSIÓN DE BUTADIENO EN TEXAS PETROCHEMICALS",
+    "carpeta": "assets/efemerides/1995-12-14-fuga-butadieno-incendio-explosion-texas-petrochemicals-houston/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "15 DICIEMBRE": {
+    "id": "173",
+    "fecha": "15 DICIEMBRE",
+    "titular": "LA CATÁSTROFE DE KYUSHU: EXPLOSIÓN EN LA MINA DE CARBÓN HOJO",
+    "carpeta": "assets/efemerides/1914-12-15-explosion-metano-polvo-carbon-mitsubishi-hojo-kyushu-japon/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "16 DICIEMBRE": {
+    "id": "174",
+    "fecha": "16 DICIEMBRE",
+    "titular": "CRUCE A CIEGAS: LA COLISIÓN AÉREA DE STATEN ISLAND EN NUEVA YORK",
+    "carpeta": "assets/efemerides/1960-12-16-colision-aerea-staten-island-united-twa-nueva-york/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "17 DICIEMBRE": {
+    "id": "175",
+    "fecha": "17 DICIEMBRE",
+    "titular": "LA TELA EN LLAMAS: EL TRÁGICO INCENDIO DEL GRAN CIRCUS EN NITERÓI",
+    "carpeta": "assets/efemerides/1961-12-17-incendio-carpa-parafina-gran-circus-norte-americano-niteroi/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "18 DICIEMBRE": {
+    "id": "176",
+    "fecha": "18 DICIEMBRE",
+    "titular": "EL ALIVIO DESVIADO: FUGA MASIVA DE ETILENO EN KURARAY AMERICA",
+    "carpeta": "assets/efemerides/2018-12-18-fuga-etileno-sobrepresion-kuraray-america-la-porte-texas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "19 DICIEMBRE": {
+    "id": "177",
+    "fecha": "19 DICIEMBRE",
+    "titular": "LA REACCIÓN DESBORDADA: DETONACIÓN EN T2 LABORATORIES EN JACKSONVILLE",
+    "carpeta": "assets/efemerides/2007-12-19-reaccion-exotermica-runaway-reactor-t2-laboratories-jacksonville/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "20 DICIEMBRE": {
+    "id": "178",
+    "fecha": "20 DICIEMBRE",
+    "titular": "EL GASODUCTO EN LLAMAS: EXPLOSIÓN EN EL TRONCAL URENGOY EN CHUVASIA",
+    "carpeta": "assets/efemerides/2022-12-20-fuga-gasoducto-explosion-mantenimiento-gazprom-chuvasia-rusia/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "21 DICIEMBRE": {
+    "id": "179",
+    "fecha": "21 DICIEMBRE",
+    "titular": "EL CIELO ROTO: LA DESTRUCCIÓN DEL VUELO PAN AM 103 EN LOCKERBIE",
+    "carpeta": "assets/efemerides/1988-12-21-atentado-bomba-pan-am-103-lockerbie-escocia/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "22 DICIEMBRE": {
+    "id": "180",
+    "fecha": "22 DICIEMBRE",
+    "titular": "LA MAREA DE CENIZA: COLAPSO DEL DIQUE DE RELAVES DE LA TVA EN KINGSTON",
+    "carpeta": "assets/efemerides/2008-12-22-rotura-dique-cenizas-carbon-tva-kingston-tennessee/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "23 DICIEMBRE": {
+    "id": "181",
+    "fecha": "23 DICIEMBRE",
+    "titular": "EL FUEGO EN LA NAFTA: EXPLOSIÓN DE HIDRODESULFURACIÓN EN EXXONMOBIL BAYTOWN",
+    "carpeta": "assets/efemerides/2021-12-23-explosion-hidrodesulfuracion-nafta-exxonmobil-baytown-texas/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "24 DICIEMBRE": {
+    "id": "182",
+    "fecha": "24 DICIEMBRE",
+    "titular": "LA TRAGEDIA DE MOROWALI: EXPLOSIÓN EN EL HORNO DE NÍQUEL DE IMIP",
+    "carpeta": "assets/efemerides/2023-12-24-explosion-horno-fundicion-niquel-cilindros-oxigeno-imip-morowali/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "25 DICIEMBRE": {
+    "id": "183",
+    "fecha": "25 DICIEMBRE",
+    "titular": "EL GAS EN NAVIDAD: FUGA TÓXICA EN ARCELORMITTAL TEMIRTAU",
+    "carpeta": "assets/efemerides/2019-12-25-fuga-gas-coqueria-monoxido-arcelormittal-temirtau-kazajistan/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "26 DICIEMBRE": {
+    "id": "184",
+    "fecha": "26 DICIEMBRE",
+    "titular": "LA MAREA DESTRUCTORA: TSUNAMI Y DAÑO INDUSTRIAL EN BANDA ACEH",
+    "carpeta": "assets/efemerides/2004-12-26-megaterremoto-tsunami-impacto-costero-pertamina-banda-aceh-indonesia/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "27 DICIEMBRE": {
+    "id": "185",
+    "fecha": "27 DICIEMBRE",
+    "titular": "EL DEPÓSITO OCULTO: EXPLOSIÓN DE PROPANO EN NORTH DIVISION DE BUFFALO",
+    "carpeta": "assets/efemerides/1983-12-27-fuga-propano-explosion-north-division-street-buffalo-nueva-york/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "28 DICIEMBRE": {
+    "id": "186",
+    "fecha": "28 DICIEMBRE",
+    "titular": "EL ABISMO EN LA TORMENTA: COLAPSO DEL PUENTE DEL TAY EN ESCOCIA",
+    "carpeta": "assets/efemerides/1879-12-28-colapso-puente-ferroviario-rio-tay-dundee-escocia/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "29 DICIEMBRE": {
+    "id": "187",
+    "fecha": "29 DICIEMBRE",
+    "titular": "EL IMPACTO EN LA TERMINAL: LA EXPLOSIÓN EN EL AEROPUERTO LAGUARDIA",
+    "carpeta": "assets/efemerides/1975-12-29-atentado-bomba-retiro-equipajes-aeropuerto-laguardia-nueva-york/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "30 DICIEMBRE": {
+    "id": "188",
+    "fecha": "30 DICIEMBRE",
+    "titular": "LA TRAGEDIA DE CROMAÑÓN: FUEGO Y SALIDAS CLAUSURADAS EN BUENOS AIRES",
+    "carpeta": "assets/efemerides/2004-12-30-incendio-puertas-bloqueadas-local-republica-cromanon-buenos-aires/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  },
+  "31 DICIEMBRE": {
+    "id": "189",
+    "fecha": "31 DICIEMBRE",
+    "titular": "LA CHISPA EN EL RÍO: INCENDIO EN LA TERMINAL FLUVIAL DE SANTARÉM",
+    "carpeta": "assets/efemerides/2005-12-31-incendio-descarga-combustible-embarcacion-terminal-fluvial-santarem/",
+    "subtitulo": "Un accidente real que dejó una lección para toda la industria."
+  }
+}

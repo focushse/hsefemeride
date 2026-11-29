@@ -1,26 +1,26 @@
+# Dossier Técnico: Expediente #021 (2027) (2027-01-21)
+
 # FUSIÓN EN LA CAVERNA: EL ACCIDENTE NUCLEAR DE LUCENS
 
-**Fecha:** 21 ENERO
-**Expediente:** #021 (2027)
-**Tipo de Riesgo:** Riesgo Nuclear y Radiológico
+**Instalación:** ENERGÍA NUCLEAR · DEFENSA EN PROFUNDIDAD
+**Disciplina:** Corrosión Bajo Paro Operativo y Contención Secundaria
+**Concepto Clave:** CAVERNA
 
-## Subtítulo
-Corrosión por condensación, rotura de tubo de presión y sellado de contención subterránea en Suiza.
+## 1. Análisis Causal y Contexto del Accidente
+El 21 de enero de 1969, en una caverna subterránea en Lucens, Suiza, el reactor experimental de agua pesada refrigerado por dióxido de carbono sufrió una fusión parcial del núcleo durante un arranque tras un prolongado paro de mantenimiento.
 
-## Descripción de los Hechos
-El 21 de enero de 1969, en Lucens, cantón de Vaud, Suiza, durante la puesta en marcha del reactor nuclear experimental de agua pesada refrigerado por dióxido de carbono, se produjo la rotura catastrófica de un tubo de presión de combustible a 6.2 megavatios térmicos. La falla provocó la pérdida violenta de refrigerante, el recalentamiento instantáneo del canal, la fusión parcial de elementos de uranio metálico y una explosión interna de vapor y gas que desprendió la tapa del blindaje superior dentro de la caverna rocosa subterránea.
+La condensación ambiental en la caverna provocó corrosión galvánica en los tubos guía de magnesio del combustible de uranio. Al elevar la potencia, las escamas de óxido bloquearon el flujo de gas refrigerante, provocando el sobrecalentamiento e ignición del magnesio a más de 650 °C, que reventó el tubo de presión.
 
-La investigación técnica posterior determinó que durante una parada previa por mantenimiento, un sello defectuoso en el soplador de gas permitió la filtración y condensación prolongada de agua dentro de los canales de refrigeración. La humedad residual acumulada provocó la corrosión acelerada de las vainas de aleación de magnesio (Magnox), desprendiendo óxidos que obstruyeron el flujo de gas refrigerante al reanudar la potencia. Al quedar sin evacuación térmica, el combustible alcanzó temperaturas críticas de fusión en segundos.
+La caverna excavada en roca y sus compuertas de hormigón retuvieron la radiactividad evitando víctimas en el exterior, pero el reactor quedó destruido. La tragedia demostró el principio de defensa en profundidad y la necesidad de inspeccionar sistemas críticos tras paradas prolongadas.
 
-A pesar de la gravedad del colapso del núcleo, no se registraron víctimas mortales ni dosis radiológicas significativas en la población exterior gracias al diseño de contención en caverna excavada en roca caliza, que actuó como barrera pasiva reteniendo los productos de fisión. El desastre de Lucens marcó el fin del programa suizo de desarrollo de reactores autóctonos y transformó para siempre los criterios de diseño de sistemas de enfriamiento de emergencia y el monitoreo estricto de humedad en reactores refrigerados por gas.
+## 2. Lecciones Críticas para la Operación
+- **Corrosión galvánica acelerada por humedad y condensación durante períodos de parada no operativa.**
+- **Bloqueo inadvertido de canales de refrigeración primaria que provocó ignición exotérmica del magnesio.**
+- **Ruptura frágil del tubo de presión de circonio por sobrecalentamiento y choque térmico del refrigerante.**
+- **Eficacia demostrada del concepto de contención secundaria pasiva para aislar contaminantes de alta energía.**
 
-## Lecciones Aprendidas Clave
-- Corrosión galvánica y desprendimiento de óxidos en vainas Magnox por humedad acumulada durante paradas de planta.
-- Obstrucción del flujo de refrigerante en tubos de presión sin redundancia de sensores de caudal individual por canal.
-- Efectividad de la contención pasiva profunda en roca para mitigar la dispersión de radioisótopos hacia el entorno.
-- Implementación de protocolos rigurosos de secado, purga con gas inerte y detección ultrasónica de humedad en circuitos primarios.
+## 3. Pregunta de Reflexión Operativa
+> *¿Inspecciona rigurosamente su planta los equipos críticos contra corrosión oculta antes de arrancar tras un paro prolongado?*
 
-## Pregunta para el Equipo
-> ¿Qué salvaguardas de ingeniería garantizan en su instalación que una parada prolongada no genere condensación o corrosión oculta que obstruya líneas críticas de refrigeración?
-
-**Fuente Técnica:** Eidgenössisches Nuklearsicherheitsinspektorat (ENSI) & OIEA (IAEA-TECDOC Accidente Lucens 1969)
+---
+**Fuente Oficial de Investigación:** Swiss Federal Nuclear Safety Inspectorate (ENSI) Historical Report on Lucens Incident (1969)
