@@ -1,0 +1,9 @@
+El 13 de enero de 1982, en Estados Unidos, un avión cayó a un río congelado en Washington porque los pilotos le creyeron a un reloj tapado de hielo.
+
+Nevaba intensamente. La tripulación no encendió los calentadores de los motores y el hielo tapó los sensores de presión.
+
+El tablero marcaba potencia máxima, pero los motores tiraban solo el 70%. El copiloto avisó que algo andaba raro, pero el capitán siguió igual.
+
+El avión despegó sin fuerza, rozó un puente lleno de autos y se hundió en el río Potomac. Murieron 78 personas.
+
+¿La lección de Focus HSE? Si un sensor marca raro en frío extremo, aborta la maniobra. Verifica la potencia real y jamás ignores una duda en el equipo. La seguridad está en los detalles.
